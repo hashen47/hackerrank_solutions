@@ -1,0 +1,3 @@
+# Beautiful Triplets
+
+- [Beautiful Triplets](https://www.hackerrank.com/challenges/beautiful-triplets/problem?isFullScreen=true)
